@@ -1,0 +1,9 @@
+torch
+tqdm
+numpy
+torchvision
+matplotlib
+Pillow
+scipy
+dotmap
+pytorch-lightning
